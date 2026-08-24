@@ -1,0 +1,30 @@
+PROJECT TITLE
+AI-Powered Smart Shopping Assistant
+
+TRACK
+Track 1: AI Growth & Agentic Commerce
+
+PROJECT OBJECTIVE
+The project helps customers find suitable products quickly through personalized recommendations based on their requirements, budget and priorities. It reduces the time required to search and compare products and improves the overall shopping experience.
+
+KEY FEATURES
+1. Personalized product recommendations
+2. Budget-aware matching
+3. Requirement/context-based scoring
+4. Product catalog and search
+5. Match percentage
+6. Responsive phone and laptop interface
+7. Dark/light mode
+
+TECHNICAL OBSTACLES & SOLUTIONS
+Challenge: Matching products to different user priorities.
+Solution: Implemented a weighted scoring engine using performance, camera, battery, value, design, rating and budget fit.
+
+Challenge: Making the interface work on phones and laptops.
+Solution: Used responsive CSS grid, flexible layouts and mobile breakpoints.
+
+Challenge: Giving useful recommendations from natural-language requirements.
+Solution: Added keyword-based context signals for common shopping requirements such as coding, camera, battery, travel, student and budget.
+
+NOTE
+The project is a front-end demo and does not claim to use a live commercial AI API. A real LLM API can be integrated in a later version.

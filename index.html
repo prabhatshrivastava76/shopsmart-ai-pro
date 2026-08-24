@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AI-powered smart shopping assistant for personalized product recommendations and comparison.">
+  <title>ShopSmart AI | Smart Shopping Assistant</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-icon">✦</span> ShopSmart <span>AI</span></div>
+    <nav>
+      <a href="#assistant">Assistant</a>
+      <a href="#products">Products</a>
+      <a href="#how">How it works</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">☾</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="pill">🤖 AI-Powered Commerce</div>
+        <h1>Shop smarter.<br><span>Choose better.</span></h1>
+        <p>Tell ShopSmart AI what you need, your budget and your priorities. Get personalized product recommendations in seconds.</p>
+        <a class="primary-btn" href="#assistant">Start Shopping →</a>
+      </div>
+      <div class="hero-card">
+        <div class="mini-label">AI recommendation</div>
+        <h3>Best match for you</h3>
+        <div class="mock-product">
+          <div class="product-emoji">💻</div>
+          <div>
+            <strong>NovaBook Pro 14</strong>
+            <p>₹54,999 · 4.6 ⭐</p>
+          </div>
+          <span class="match">96%</span>
+        </div>
+        <div class="reason">✓ Fits your budget &nbsp; ✓ Great for programming</div>
+      </div>
+    </section>
+
+    <section id="assistant" class="section">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">PERSONAL SHOPPING AGENT</span>
+          <h2>What are you looking for?</h2>
+        </div>
+        <span class="step">Step 1 of 1</span>
+      </div>
+
+      <div class="assistant-grid">
+        <div class="panel form-panel">
+          <label for="category">Product category</label>
+          <select id="category">
+            <option value="laptop">Laptop</option>
+            <option value="phone">Smartphone</option>
+            <option value="headphones">Headphones</option>
+            <option value="watch">Smartwatch</option>
+          </select>
+
+          <label for="need">Describe your needs</label>
+          <textarea id="need" rows="4" placeholder="Example: I need a laptop for MCA programming, coding and daily college work..."></textarea>
+
+          <label for="budget">Maximum budget: <strong id="budgetValue">₹60,000</strong></label>
+          <input id="budget" type="range" min="5000" max="150000" step="1000" value="60000">
+
+          <div class="priority-title">Top priorities</div>
+          <div class="chips" id="priorities">
+            <button class="chip active" data-priority="performance">⚡ Performance</button>
+            <button class="chip" data-priority="camera">📷 Camera</button>
+            <button class="chip" data-priority="battery">🔋 Battery</button>
+            <button class="chip" data-priority="value">💰 Value</button>
+            <button class="chip" data-priority="design">✨ Design</button>
+          </div>
+
+          <button class="primary-btn full" id="recommendBtn">✨ Get AI Recommendations</button>
+          <p class="small-note">Demo project: recommendations are generated from the included product dataset and scoring engine.</p>
+        </div>
+
+        <div class="panel result-panel" id="resultPanel">
+          <div class="empty-state" id="emptyState">
+            <div class="empty-icon">🛍️</div>
+            <h3>Your recommendations will appear here</h3>
+            <p>Enter your requirements and click “Get AI Recommendations”.</p>
+          </div>
+          <div id="results" class="hidden"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="section">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">PRODUCT CATALOG</span>
+          <h2>Explore products</h2>
+        </div>
+        <input class="search" id="search" type="search" placeholder="Search products...">
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section id="how" class="section how-section">
+      <span class="eyebrow">HOW IT WORKS</span>
+      <h2>From requirements to recommendation</h2>
+      <div class="how-grid">
+        <div class="how-card"><b>01</b><h3>Tell us what you need</h3><p>Choose a category, describe your use case and set your budget.</p></div>
+        <div class="how-card"><b>02</b><h3>AI scoring engine</h3><p>The assistant evaluates price, rating, specifications and selected priorities.</p></div>
+        <div class="how-card"><b>03</b><h3>Compare & decide</h3><p>See your top matches with a clear match score and reasons.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div><strong>ShopSmart AI</strong> — AI-Powered Smart Shopping Assistant</div>
+    <div>Built as an MCA project • Responsive on phone & laptop</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
